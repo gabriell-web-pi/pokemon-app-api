@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Pokédex",
+    "slug": "pokedex-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101a26",
+    "ios": {
+      "bundleIdentifier": "com.pokedexexpo.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.pokedexexpo.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#c8332b"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

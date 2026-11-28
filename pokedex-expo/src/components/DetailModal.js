@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Image, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { artwork, fetchDetail, nice, pad } from '../api';
+import TcgCards from './TcgCards';
 import { STAT_PT, TYPE_COLOR, TYPE_PT, colors } from '../theme';
 
 export default function DetailModal(props) {
@@ -78,6 +79,7 @@ function Sheet({ id, ids, fav, onToggleFav, onChange, onClose }) {
                   <View style={styles.bg}><View style={[styles.fg, { width: `${Math.min(100, s.base_stat / 1.8)}%` }]} /></View>
                 </View>
               ))}
+              <TcgCards key={data.id} dex={data.id} />
               <View style={styles.nav}>
                 <Pressable disabled={prev == null} onPress={() => onChange(prev)} style={[styles.navBtn, prev == null && styles.off]}>
                   <Text style={styles.navText}>‹ Anterior</Text>
